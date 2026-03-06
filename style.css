@@ -1,0 +1,85 @@
+/* .dark {
+  background-color: gray;
+  color: white;
+} */
+
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* body layout */
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f8;
+  transition: 0.3s;
+}
+
+/* container */
+body > div {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* input */
+input {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* buttons */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  background: #05b105;
+  color: white;
+  transition: 0.2s;
+}
+.toggle-btn {
+  background-color: rgb(162, 162, 162);
+  color: black;
+}
+.clear-btn {
+  background-color: rgb(161, 1, 1);
+}
+.remove-btn {
+  background-color: rgb(226, 145, 14);
+}
+
+button:hover {
+  background: #0f5ec7;
+}
+
+/* name display */
+#nameDisplay {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* DARK MODE */
+
+.dark {
+  background-color: grey !important;
+  color: white;
+}
